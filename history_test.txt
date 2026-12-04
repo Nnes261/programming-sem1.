@@ -1,0 +1,1 @@
+Stable peripheral config v1.0
