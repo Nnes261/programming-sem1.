@@ -15,3 +15,11 @@ build/
 *.bin
 lab08/devicedb
 lab08/devicedb.exe
+
+# Lab 08 build artifacts
+build/
+*.o
+*.i
+*.bin
+lab08/devicedb
+lab08/devicedb.exe
